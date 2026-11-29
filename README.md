@@ -1,6 +1,6 @@
 # Yr Player Pro — YRP
 
-[![Release](https://img.shields.io/badge/release-v1.0.7-2BD47D?style=for-the-badge)](https://github.com/yazid900/y-player_pro/releases/tag/v1.0.7)
+[![Release](https://img.shields.io/badge/release-v1.0.8-2BD47D?style=for-the-badge)](https://github.com/yazid900/y-player_pro/releases/tag/v1.0.8)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-2BD47D?style=for-the-badge)
 ![Stack](https://img.shields.io/badge/stack-WPF%20%7C%20MAUI%20%7C%20.NET%2010-512BD4?style=for-the-badge)
 ![Wallet](https://img.shields.io/badge/identity-MAC%20%2B%20Device%20Key-E8B44A?style=for-the-badge)
@@ -13,9 +13,9 @@
 
 | الملف | الوصف | التحميل |
 |---|---|---|
-| `YrPlayerPro_Setup_v1.0.7.exe` | مثبّت Windows x64 كامل، لا يحتاج تثبيت .NET | [تحميل المثبّت](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/YrPlayerPro_Setup_v1.0.7.exe) |
-| `YrPlayerPro_v1.0.7.apk` | تطبيق أندرويد للهاتف (Android 8.0+) | [تحميل APK](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/YrPlayerPro_v1.0.7.apk) |
-| `SHA256SUMS.txt` | بصمات التحقق من الملفات | [عرض البصمات](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/SHA256SUMS.txt) |
+| `YrPlayerPro_Setup_v1.0.8.exe` | مثبّت Windows x64 كامل، لا يحتاج تثبيت .NET | [تحميل المثبّت](https://github.com/yazid900/y-player_pro/releases/download/v1.0.8/YrPlayerPro_Setup_v1.0.8.exe) |
+| `YrPlayerPro_v1.0.8.apk` | تطبيق أندرويد للهاتف (Android 8.0+) | [تحميل APK](https://github.com/yazid900/y-player_pro/releases/download/v1.0.8/YrPlayerPro_v1.0.8.apk) |
+| `SHA256SUMS.txt` | بصمات التحقق من الملفات | [عرض البصمات](https://github.com/yazid900/y-player_pro/releases/download/v1.0.8/SHA256SUMS.txt) |
 
 > يُنصح دائماً بتنزيل الإصدار من صفحة [Releases](https://github.com/yazid900/y-player_pro/releases) والتحقق من البصمة قبل التثبيت.
 
@@ -27,14 +27,15 @@
 - **قوائم ضخمة بانتظار مستمر:** يعمل مع أكثر من 16,000 قناة وأكثر من 65,000 فيلم/مسلسل من نفس المصدر، مع شريط تقدّم حتى 100% وانتظار غير محدود حتى تكتمل القائمة.
 - **دخول مباشر للمشاهدة:** النقر على بطاقة القائمة يفعّلها ويفتح شاشة المشاهدة فوراً بينما يستمر التحميل في الخلفية.
 - **إدارة عن بُعد:** أضف القوائم وفعّلها واحذفها من الموقع، وستظهر داخل البرنامج تلقائياً خلال ثوانٍ.
-- **هوية بصرية:** خط **Tajawal** مضمّن، أخضر جزائري `#2BD47D` وذهبي `#E8B44A`، وحواف شبه مربّعة.
+- **هوية بصرية:** خط **Tajawal** مضمّن، أخضر جزائري `#2BD47D` وذهبي `#E8B44A`، وحواف شبه مربّعة، وأيقونات ثلاثية الأبعاد للهاتف.
+- **واجهة هاتف موسّعة:** شاشة دخول متحركة، تبويبات سفلية للقنوات والأكثر مشاهدة وعن التطبيق والحساب، وترتيب يبدأ بقنوات beIN ثم العربية ثم باقي اللغات.
 - **حماية الهوية:** الدخول إلى الموقع بـ **MAC** و**Device Key** فقط، ولا توجد أوامر تحكم بالجهاز عن بُعد.
 
 ---
 
 ## أول تشغيل
 
-1. شغّل `YrPlayerPro_Setup_v1.0.7.exe` واتبع معالج التثبيت.
+1. شغّل `YrPlayerPro_Setup_v1.0.8.exe` واتبع معالج التثبيت.
 2. عند أول إقلاع، سترى شاشة تفعيل تعرض **MAC** و**Device Key** ورابط الموقع.
 3. افتح [https://yr-player.page.gd/](https://yr-player.page.gd/) وأدخل نفس القيم لإدارة قوائمك.
 4. أضف قائمة Xtream أو رابط M3U من داخل البرنامج أو من الموقع، ثم انقر على البطاقة للبدء بالمشاهدة.
@@ -43,10 +44,12 @@
 
 ### على الهاتف
 
-1. نزّل `YrPlayerPro_v1.0.7.apk` من جدول التحميل أعلاه، وافتحه للتثبيت.
+1. نزّل `YrPlayerPro_v1.0.8.apk` من جدول التحميل أعلاه، وافتحه للتثبيت.
 2. افتح التطبيق وأدخل نفس **MAC** و**Device Key** المسجّلين في الموقع.
-3. انقر على بطاقة القائمة؛ تظهر القنوات الحية فقط مع تصنيفاتها وشعاراتها، مع بحث سريع وزر للعرض الموسّع يعمل عند قلب الهاتف.
-4. تُحفظ القنوات على الهاتف كاش للمرة القادمة.
+3. تظهر شاشة دخول متحركة بأيقونة التطبيق ثلاثية الأبعاد، ثم شاشة الدخول.
+4. انقر على بطاقة القائمة؛ تظهر القنوات الحية فقط مع تصنيفاتها وشعاراتها. تبدأ قنوات **beIN SPORTS** أولاً، ثم القنوات العربية، ثم باقي اللغات.
+5. استخدم التبويبات السفلية: **▦ القنوات**، **★ الأكثر مشاهدة**، **ⓘ عن التطبيق**، **◉ حسابي** لعرض التعريف والروابط.
+6. الضغط على أي بطاقة قناة يبدأ البث فوراً؛ شاشة المشاهدة الموسّعة تعمل عند قلب الهاتف، وتُحفظ القنوات كاش للمرة القادمة.
 
 للخطوات المفصلة راجع [دليل الأندرويد بالعربية](ANDROID_AR.md).
 
@@ -66,8 +69,8 @@
 بعد التنزيل، تحقق من البصمة:
 
 ```powershell
-Get-FileHash .\YrPlayerPro_Setup_v1.0.7.exe -Algorithm SHA256
-Get-FileHash .\YrPlayerPro_v1.0.7.apk -Algorithm SHA256
+Get-FileHash .\YrPlayerPro_Setup_v1.0.8.exe -Algorithm SHA256
+Get-FileHash .\YrPlayerPro_v1.0.8.apk -Algorithm SHA256
 ```
 
 قارن النتيجة مع `SHA256SUMS.txt` المرفق بالإصدار.
