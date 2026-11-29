@@ -18,7 +18,7 @@
 3. للتحقق، افتح `SHA256SUMS.txt` وابحث عن البصمة الخاصة بالملف:
 
 ```text
-9AF31FC3B9EC04F22D8D2E78980B4F778AEF2B6D46B3AC1392DEE7B05C51B3EA  YrPlayerPro_v1.0.9.apk
+EED6495F23D2C89B2C2E103D8B90EEAB69892EA6D0DC796DAD767C06ADEE0327  YrPlayerPro_v1.0.9.apk
 ```
 
 على الهاتف يمكنك التحقق باستخدام أي تطبيق موثوق لعرض بصمة SHA-256 للملف قبل تثبيته.
