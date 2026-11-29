@@ -14,7 +14,7 @@
 | الملف | الوصف | التحميل |
 |---|---|---|
 | `YrPlayerPro_Setup_v1.0.7.exe` | مثبّت Windows x64 كامل، لا يحتاج تثبيت .NET | [تحميل المثبّت](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/YrPlayerPro_Setup_v1.0.7.exe) |
-| `YrPlayerPro_v1.0.7.apk` | تطبيق أندرويد للهاتف (Android 8.0+) | [تحميل APK](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/YrPlayerPro_v1.0.7.apk) |
+| تطبيق أندرويد للهاتف | قيد التجربة النهائية؛ سيتوفر رابطه بعد اكتمال الاختبار | — |
 | `SHA256SUMS.txt` | بصمات التحقق من الملفات | [عرض البصمات](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/SHA256SUMS.txt) |
 
 > يُنصح دائماً بتنزيل الإصدار من صفحة [Releases](https://github.com/yazid900/y-player_pro/releases) والتحقق من البصمة قبل التثبيت.
@@ -43,9 +43,7 @@
 
 ### على الهاتف
 
-1. نزّل `YrPlayerPro_v1.0.7.apk` من جدول التحميل أعلاه، وافتحه للتثبيت.
-2. افتح التطبيق وأدخل نفس **MAC** و**Device Key** المسجّلين في الموقع.
-3. انقر على بطاقة القائمة لبدء المشاهدة؛ تُحفظ القائمة على الهاتف كاش للمرة القادمة.
+نسخة الأندرويد تخضع للاختبار النهائي على جهاز حقيقي ومحاكي، ولم يُنشر رابط تحميلها بعد. عند اكتمال الاختبار سيُضاف ملف APK إلى صفحة الإصدار مع بصمته.
 
 للخطوات المفصلة راجع [دليل الأندرويد بالعربية](ANDROID_AR.md).
 
@@ -66,7 +64,6 @@
 
 ```powershell
 Get-FileHash .\YrPlayerPro_Setup_v1.0.7.exe -Algorithm SHA256
-Get-FileHash .\YrPlayerPro_v1.0.7.apk -Algorithm SHA256
 ```
 
 قارن النتيجة مع `SHA256SUMS.txt` المرفق بالإصدار.
