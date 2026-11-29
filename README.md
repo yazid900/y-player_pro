@@ -1,11 +1,11 @@
 # Yr Player Pro — YRP
 
 [![Release](https://img.shields.io/badge/release-v1.0.7-2BD47D?style=for-the-badge)](https://github.com/yazid900/y-player_pro/releases/tag/v1.0.7)
-![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D6?style=for-the-badge)
-![Stack](https://img.shields.io/badge/stack-WPF%20%7C%20.NET%2010-512BD4?style=for-the-badge)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Android-2BD47D?style=for-the-badge)
+![Stack](https://img.shields.io/badge/stack-WPF%20%7C%20MAUI%20%7C%20.NET%2010-512BD4?style=for-the-badge)
 ![Wallet](https://img.shields.io/badge/identity-MAC%20%2B%20Device%20Key-E8B44A?style=for-the-badge)
 
-مشغّل IPTV سريع لواجهة Windows، بهوية **YRP** الجديدة، وكاش دائم على القرص، وإدارة قوائم عن بُعد عبر موقع ويب آمن — بدون فتح منافذ أو إعدادات شبكة.
+مشغّل IPTV سريع لواجهتي **Windows** و**Android**، بهوية **YRP** الجديدة، وكاش دائم على القرص، وإدارة قوائم عن بُعد عبر موقع ويب آمن — بدون فتح منافذ أو إعدادات شبكة.
 
 ---
 
@@ -14,6 +14,7 @@
 | الملف | الوصف | التحميل |
 |---|---|---|
 | `YrPlayerPro_Setup_v1.0.7.exe` | مثبّت Windows x64 كامل، لا يحتاج تثبيت .NET | [تحميل المثبّت](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/YrPlayerPro_Setup_v1.0.7.exe) |
+| `YrPlayerPro_v1.0.7.apk` | تطبيق أندرويد للهاتف (Android 8.0+) | [تحميل APK](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/YrPlayerPro_v1.0.7.apk) |
 | `SHA256SUMS.txt` | بصمات التحقق من الملفات | [عرض البصمات](https://github.com/yazid900/y-player_pro/releases/download/v1.0.7/SHA256SUMS.txt) |
 
 > يُنصح دائماً بتنزيل الإصدار من صفحة [Releases](https://github.com/yazid900/y-player_pro/releases) والتحقق من البصمة قبل التثبيت.
@@ -40,6 +41,14 @@
 
 يتم نسخ إعداداتك وقوائمك وكاش النسخ السابقة تلقائياً عند الترقية، دون فقدان البيانات.
 
+### على الهاتف
+
+1. نزّل `YrPlayerPro_v1.0.7.apk` من جدول التحميل أعلاه، وافتحه للتثبيت.
+2. افتح التطبيق وأدخل نفس **MAC** و**Device Key** المسجّلين في الموقع.
+3. انقر على بطاقة القائمة لبدء المشاهدة؛ تُحفظ القائمة على الهاتف كاش للمرة القادمة.
+
+للخطوات المفصلة راجع [دليل الأندرويد بالعربية](ANDROID_AR.md).
+
 ---
 
 ## الموقع المرافق
@@ -47,7 +56,7 @@
 - الرابط: [https://yr-player.page.gd/](https://yr-player.page.gd/)
 - المزامنة تعمل عبر HTTPS فقط، دون port forwarding.
 
-لا تتوفّر ملفات مصدر للتنزيل؛ الإصدار مخصّص لتثبيت البرنامج فقط.
+لا تتوفّر ملفات مصدر للتنزيل؛ الإصدار مخصّص لتثبيت البرنامج والتطبيق فقط.
 
 ---
 
@@ -57,6 +66,7 @@
 
 ```powershell
 Get-FileHash .\YrPlayerPro_Setup_v1.0.7.exe -Algorithm SHA256
+Get-FileHash .\YrPlayerPro_v1.0.7.apk -Algorithm SHA256
 ```
 
 قارن النتيجة مع `SHA256SUMS.txt` المرفق بالإصدار.
@@ -67,7 +77,7 @@ Get-FileHash .\YrPlayerPro_Setup_v1.0.7.exe -Algorithm SHA256
 
 - التطبيق يرسل فقط **MAC** و**Device Key** وبيانات القوائم إلى الموقع المرافق.
 - لا يوجد أي أمر تحكم بالجهاز (تشغيل/إيقاف/ملء شاشة) عبر الويب.
-- بيانات القنوات تُخزّن محلياً على جهازك في `%APPDATA%\YrPlayerPro\cache`.
+- بيانات القنوات تُخزّن محلياً في `%APPDATA%\YrPlayerPro\cache` على Windows، وداخل مساحة التطبيق الخاصة على الهاتف.
 
 ---
 
